@@ -11,7 +11,7 @@ The idea follows [Toprr](https://github.com/glenngit/toprr). No code is taken fr
 ## Install
 
 1. In Silo, open Admin, Plugins, and add this repository URL:
-   `https://raw.githubusercontent.com/Sauger-Dev/sauger/silo-toprr/silo-toprr/repository.json`
+   `https://raw.githubusercontent.com/Sauger-Dev/silo-toprr/main/repository.json`
 2. Install **Silo Toprr**.
 3. In its settings, add a TMDB API key and your country code (default `GB`).
 4. Reload Silo. **Toprr** appears in the sidebar.

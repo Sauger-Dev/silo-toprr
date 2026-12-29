@@ -1,4 +1,4 @@
-module github.com/Sauger-Dev/sauger/silo-toprr
+module github.com/Sauger-Dev/silo-toprr
 
 go 1.26.0
 

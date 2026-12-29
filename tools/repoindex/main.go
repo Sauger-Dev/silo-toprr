@@ -38,7 +38,7 @@ func main() {
 	// snake_case names and numeric enums, not protojson.
 	out, err := json.MarshalIndent(map[string]any{"plugins": []any{map[string]any{
 		"manifest": manifest,
-		"repo_url": "https://github.com/Sauger-Dev/sauger",
+		"repo_url": "https://github.com/Sauger-Dev/silo-toprr",
 		"binaries": binaries,
 	}}}, "", "  ")
 	if err != nil {
